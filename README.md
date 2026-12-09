@@ -119,7 +119,7 @@ NYC-Airbnb-Room-Type-Predictor/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/NYC-Airbnb-Room-Type-Predictor.git
+git clone https://github.com/pulkitsharma181/NYC-Airbnb-Room-Type-Predictor
 ```
 
 ### 2. Navigate to the Backend
